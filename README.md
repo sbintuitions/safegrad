@@ -2,7 +2,7 @@
 
 **SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models**
 
-[![Paper & results](https://img.shields.io/badge/project-page-22201d)](https://vmdlab.github.io/safegrad/) [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-22201d)](LICENSE)
+[![Paper & results](https://img.shields.io/badge/project-page-22201d)](https://vmdlab.github.io/safegrad/) [![Dataset](https://img.shields.io/badge/dataset-huggingface%20(gated)-22201d)](https://huggingface.co/datasets/sbintuitions/safegrad) [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-22201d)](LICENSE)
 
 > **Pipeline v1 (v1.0.0)** — the Adversarial Severity Ladders (ASL) pipeline and benchmark described in the SafeGrad paper: 1,026 ladders over four rungs (L0–L3) and 11 risk categories.
 
@@ -227,6 +227,7 @@ If you use SafeGrad in your research, please cite the WACV 2027 paper:
 ```
 
 Paper and results: [project page](https://vmdlab.github.io/safegrad/).
+Dataset (gated, verified researchers): [sbintuitions/safegrad](https://huggingface.co/datasets/sbintuitions/safegrad).
 
 ---
 
